@@ -1,0 +1,2 @@
+# Edusynergy
+LMS for academic 
